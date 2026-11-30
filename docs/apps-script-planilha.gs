@@ -265,7 +265,8 @@ function criarAbaDatas() {
 
   var inicial = [
     ['Dia Nacional do Forró',   new Date(2026, 11, 11), new Date(2026, 11, 13), 972, 1079, 218, 364, 8, true],
-    ['Imersão na Agroecologia', new Date(2026, 11, 18), new Date(2026, 11, 20), 972, 1079, 218, 364, 8, true]
+    ['Imersão na Agroecologia', new Date(2026, 11, 18), new Date(2026, 11, 20), 972, 1079, 218, 364, 8, true],
+    ['Ano Novo na Fazenda',     new Date(2026, 11, 30), new Date(2027, 0, 3),   972, 1079, 218, 364, 8, true]
   ];
   aba.getRange(2, 1, inicial.length, COLUNAS_DATAS.length).setValues(inicial);
 
